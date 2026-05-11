@@ -48,7 +48,3 @@ When you press `Ctrl+C`, the server:
 3. Waits for client goroutines to exit
 4. Drains and closes the message broker
 5. Exits cleanly
-
-## Project structure
-
-- `tcpserver/main.go` — TCP server, hub, client handlers, shutdown flow
